@@ -1,0 +1,76 @@
+{
+  "documents": [
+    {
+      "doc_id": "Nikolaj_Coster-Waldau",
+      "title": "Nikolaj Coster-Waldau",
+      "passages": [
+        "Nikolaj William Coster-Waldau is a Danish actor and producer.",
+        "He graduated from the Danish National School of Performing Arts in Copenhagen in 1993.",
+        "He became widely known for his role as Jaime Lannister in the HBO fantasy series Game of Thrones.",
+        "He played Detective John Amsterdam in the short-lived Fox television series New Amsterdam (2008).",
+        "He also appeared as Frank Pike in the 2009 Fox television film Virtuality."
+      ]
+    },
+    {
+      "doc_id": "Roman_Atwood",
+      "title": "Roman Atwood",
+      "passages": [
+        "Roman Bernard Atwood is an American YouTube personality, prankster, and content creator.",
+        "He produces vlogs discussing his family and humorous life situations.",
+        "His vlogging channel 'RomanAtwoodVlogs' has received billions of views and millions of subscribers.",
+        "He is the first creator to have won a Streamy Award for Brand Campaign."
+      ]
+    },
+    {
+      "doc_id": "2010_World_Series",
+      "title": "2010 World Series",
+      "passages": [
+        "The 2010 World Series was the 106th edition of Major League Baseball's championship series.",
+        "The best-of-seven playoff was played between the American League champion Texas Rangers and the National League champion San Francisco Giants.",
+        "The 2010 World Series was won by the San Francisco Giants, defeating the Texas Rangers 4 games to 1.",
+        "Edgar Rentería was named the World Series Most Valuable Player."
+      ]
+    },
+    {
+      "doc_id": "Michael_Keaton",
+      "title": "Michael Keaton",
+      "passages": [
+        "Michael John Douglas, known professionally as Michael Keaton, is an American actor.",
+        "Michael Keaton first rose to fame for his roles on the CBS sitcoms Report to Murphy and Working Stiffs, and gained acclaim for his comedy roles in Night Shift and Beetlejuice.",
+        "He earned further critical praise for his dramatic portrayal of Bruce Wayne / Batman in Tim Burton's Batman (1989) and Batman Returns (1992).",
+        "He received an Academy Award nomination for Best Actor for his role in the 2014 black comedy film Birdman."
+      ]
+    },
+    {
+      "doc_id": "Andy_Roddick",
+      "title": "Andy Roddick",
+      "passages": [
+        "Andy Roddick is an American former world No. 1 tennis player who won the 2003 US Open.",
+        "He reached four other major finals (Wimbledon three times and the US Open once).",
+        "Roddick retired from professional tennis following the 2012 US Open.",
+        "In his Olympic career, Roddick competed in the 2004 Athens and 2012 London Olympics."
+      ]
+    },
+    {
+      "doc_id": "Hubble_Space_Telescope",
+      "title": "Hubble Space Telescope",
+      "passages": [
+        "The Hubble Space Telescope is a space telescope that was launched into low Earth orbit in 1990 and remains in operation.",
+        "Hubble's orbit outside the distortion of Earth's atmosphere allows it to capture extremely high-resolution images.",
+        "Hubble is the only telescope designed to be maintained in space by astronauts through five servicing missions.",
+        "The last servicing mission, Servicing Mission 4, was conducted by Space Shuttle Atlantis in 2009."
+      ]
+    },
+    {
+      "doc_id": "Alan_Turing",
+      "title": "Alan Turing",
+      "passages": [
+        "Alan Mathison Turing was born in Maida Vale, London on 23 June 1912.",
+        "He was an English mathematician, computer scientist, logician, cryptanalyst, philosopher, and theoretical biologist.",
+        "During the Second World War, Turing was a leading participant in wartime codebreaking at Bletchley Park.",
+        "He devised techniques for breaking German ciphers, including the Enigma machine.",
+        "He is widely considered to be the father of theoretical computer science and artificial intelligence."
+      ]
+    }
+  ]
+}
